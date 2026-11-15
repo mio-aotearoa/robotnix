@@ -2,320 +2,320 @@
   "device_info": {
     "alpha": {
       "akita": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "barbet": {
         "git_tag": "2025021000",
         "build_time": 1739167270
       },
       "blazer": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "bluejay": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "bramble": {
         "git_tag": "2025021000",
         "build_time": 1739167270
       },
       "caiman": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "cheetah": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "comet": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "coral": {
         "git_tag": "2025012701",
         "build_time": 1737953298
       },
       "felix": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "flame": {
         "git_tag": "2025012701",
         "build_time": 1737953298
       },
       "frankel": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "husky": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "komodo": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "lynx": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "mustang": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "oriole": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "panther": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "rango": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "raven": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "redfin": {
         "git_tag": "2025021000",
         "build_time": 1739167270
       },
       "shiba": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "sunfish": {
         "git_tag": "2025012701",
         "build_time": 1737953298
       },
       "tangorpro": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "tegu": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "tokay": {
-        "git_tag": "2026110700",
-        "build_time": 1794025828
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       }
     },
     "beta": {
       "akita": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "barbet": {
         "git_tag": "2025021000",
         "build_time": 1739167270
       },
       "blazer": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "bluejay": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "bramble": {
         "git_tag": "2025021000",
         "build_time": 1739167270
       },
       "caiman": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "cheetah": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "comet": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "coral": {
         "git_tag": "2025012701",
         "build_time": 1737953298
       },
       "felix": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "flame": {
         "git_tag": "2025012701",
         "build_time": 1737953298
       },
       "frankel": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "husky": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "komodo": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "lynx": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "mustang": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "oriole": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "panther": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "rango": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "raven": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "redfin": {
         "git_tag": "2025021000",
         "build_time": 1739167270
       },
       "shiba": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "sunfish": {
         "git_tag": "2025012701",
         "build_time": 1737953298
       },
       "tangorpro": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "tegu": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "tokay": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       }
     },
     "stable": {
       "akita": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "barbet": {
         "git_tag": "2025021000",
         "build_time": 1739167270
       },
       "blazer": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "bluejay": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "bramble": {
         "git_tag": "2025021000",
         "build_time": 1739167270
       },
       "caiman": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "cheetah": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "comet": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "coral": {
         "git_tag": "2025012701",
         "build_time": 1737953298
       },
       "felix": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "flame": {
         "git_tag": "2025012701",
         "build_time": 1737953298
       },
       "frankel": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "husky": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "komodo": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "lynx": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "mustang": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "oriole": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "panther": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "rango": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "raven": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "redfin": {
         "git_tag": "2025021000",
         "build_time": 1739167270
       },
       "shiba": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "sunfish": {
         "git_tag": "2025012701",
         "build_time": 1737953298
       },
       "tangorpro": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "tegu": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       },
       "tokay": {
-        "git_tag": "2026110200",
-        "build_time": 1793660942
+        "git_tag": "2026111300",
+        "build_time": 1794537720
       }
     }
   },
@@ -327,7 +327,6 @@
   "git_tags": [
     "2025012701",
     "2025021000",
-    "2026110200",
-    "2026110700"
+    "2026111300"
   ]
 }
