@@ -267,6 +267,12 @@ in
       default = "$ANDROID_PRODUCT_OUT/otatools.zip";
       type = types.str;
     };
+
+    packageWithDist = mkOption {
+      internal = true;
+      default = false;
+      type = types.bool;
+    };
   };
 
   config = mkMerge [
@@ -537,12 +543,18 @@ in
           makeTargets = [
             "target-files-package"
             "otatools-package"
-          ];
+          ]
+          ++ lib.optional config.packageWithDist "dist";
           # Note that $ANDROID_PRODUCT_OUT is set by lunch above
           installPhase = ''
             mkdir -p $out
             cp --reflink=auto ${config.otatoolsOutPath} $out/otatools.zip
-            cp --reflink=auto $ANDROID_PRODUCT_OUT/obj/PACKAGING/target_files_intermediates/${config.targetFilesName} $out/
+            cp --reflink=auto ${
+              if config.packageWithDist then
+                "out/dist/*target_files*.zip"
+              else
+                "$ANDROID_PRODUCT_OUT/obj/PACKAGING/target_files_intermediates/${config.targetFilesName}"
+            } "$out/${config.targetFilesName}"
           '';
         };
 
@@ -612,7 +624,7 @@ in
         # simultaneously
         otaToolsQuick = fixOtaTools (mkAndroid {
           name = "otatools.zip";
-          makeTargets = [ "otatools-package" ];
+          makeTargets = [ "otatools-package" ] ++ lib.optional config.packageWithDist "dist";
           installPhase = ''
             cp --reflink=auto ${config.otatoolsOutPath} $out
           '';

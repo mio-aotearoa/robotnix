@@ -69,18 +69,23 @@ in
     # TODO: Should some of these be in system?
     product.extraConfig = "PRODUCT_PACKAGE_OVERLAYS += robotnix/overlay";
 
-    source.dirs."robotnix/overlay".src = (
-      pkgs.symlinkJoin {
-        name = "robotnix-overlay";
-        paths = lib.mapAttrsToList (
-          relativePath: packageResources:
-          (pkgs.writeTextFile {
-            name = "${lib.replaceStrings [ "/" ] [ "=" ] relativePath}-resources";
-            text = robotnixlib.configXML packageResources;
-            destination = "/${relativePath}/res/values/default.xml"; # I think it's ok that the name doesn't match the original--since they all get merged anyway
-          })
-        ) config.resources;
-      }
-    );
+    source.dirs."robotnix/overlay".src =
+      pkgs.runCommand "robotnix-overlay"
+        {
+          resources = lib.mapAttrsToList (
+            relativePath: packageResources:
+            (pkgs.writeTextFile {
+              name = "${lib.replaceStrings [ "/" ] [ "=" ] relativePath}-resources";
+              text = robotnixlib.configXML packageResources;
+              destination = "/${relativePath}/res/values/default.xml"; # I think it's ok that the name doesn't match the original--since they all get merged anyway
+            })
+          ) config.resources;
+        }
+        ''
+          mkdir -p "$out"
+          for resource in $resources; do
+            cp -r --no-preserve=mode "$resource"/. "$out"
+          done
+        '';
   };
 }

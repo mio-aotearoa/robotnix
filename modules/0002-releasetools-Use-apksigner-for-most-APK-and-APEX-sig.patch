@@ -14,17 +14,13 @@ Issue: calyxos#3430
 Change-Id: Icf645f9a0a9b928a424776e7069ab2fa0f3c6ea3
 Rebased-By: cyclopentane <me@cyclopentane.eu>
 ---
- tools/releasetools/apex_utils.py |  8 +++++-
- tools/releasetools/common.py     | 46 +++++++++++++++++++++++++-------
- 2 files changed, 43 insertions(+), 11 deletions(-)
-
 diff --git a/tools/releasetools/apex_utils.py b/tools/releasetools/apex_utils.py
-index 58b949167e..2b10d091cd 100644
+index 9e8ba7b..ccd083b 100644
 --- a/tools/releasetools/apex_utils.py
 +++ b/tools/releasetools/apex_utils.py
-@@ -395,6 +395,11 @@ def SignUncompressedApex(avbtool, apex_file, payload_key, container_key,
+@@ -396,6 +396,11 @@ def SignUncompressedApex(avbtool, apex_file, payload_key, container_key,
    extra_signapk_args = OPTIONS.extra_signapk_args[:]
-   extra_signapk_args.extend(['-a', '4096', '--align-file-size'])
+   extra_signapk_args.extend(['--align-file-size'])
  
 +  # Specify the 4K alignment when calling apksigner.
 +  # apksigner alignment support (-a) is required by APEX containers, or boot fails.
@@ -34,7 +30,7 @@ index 58b949167e..2b10d091cd 100644
    password = container_pw.get(container_key) if container_pw else None
    common.SignFile(
        apex_file,
-@@ -402,7 +407,8 @@ def SignUncompressedApex(avbtool, apex_file, payload_key, container_key,
+@@ -403,7 +408,8 @@ def SignUncompressedApex(avbtool, apex_file, payload_key, container_key,
        container_key,
        password,
        codename_to_api_level_map=codename_to_api_level_map,
@@ -45,7 +41,7 @@ index 58b949167e..2b10d091cd 100644
    return signed_apex
  
 diff --git a/tools/releasetools/common.py b/tools/releasetools/common.py
-index 1ea01d7de8..6b452af3b0 100644
+index 34aafd2..035a357 100644
 --- a/tools/releasetools/common.py
 +++ b/tools/releasetools/common.py
 @@ -79,8 +79,10 @@ class Options(object):
@@ -59,7 +55,7 @@ index 1ea01d7de8..6b452af3b0 100644
      self.aapt2_path = "aapt2"
      self.java_path = "java"  # Use the one on the path by default.
      self.java_args = ["-Xmx4096m"]  # The default JVM args.
-@@ -2528,7 +2530,7 @@ def GetMinSdkVersionInt(apk_name, codename_to_api_level_map):
+@@ -2548,7 +2550,7 @@ def GetMinSdkVersionInt(apk_name, codename_to_api_level_map):
  
  def SignFile(input_name, output_name, key, password, min_api_level=None,
               codename_to_api_level_map=None, whole_file=False,
@@ -68,7 +64,7 @@ index 1ea01d7de8..6b452af3b0 100644
    """Sign the input_name zip/jar/apk, producing output_name.  Use the
    given key and password (the latter may be None if the key does not
    have a password.
-@@ -2547,23 +2549,38 @@ def SignFile(input_name, output_name, key, password, min_api_level=None,
+@@ -2565,7 +2567,8 @@ def SignFile(input_name, output_name, key, password, min_api_level=None,
    encountered as the APK's minSdkVersion.
  
    Caller may optionally specify extra args to be passed to SignApk, which
@@ -78,8 +74,7 @@ index 1ea01d7de8..6b452af3b0 100644
  
    log_on_success can be provided to log output of signing file on success,
    default behavior is to skip logging when signing is successful.
-   """
-   if codename_to_api_level_map is None:
+@@ -2574,15 +2577,30 @@ def SignFile(input_name, output_name, key, password, min_api_level=None,
      codename_to_api_level_map = {}
    if extra_signapk_args is None:
      extra_signapk_args = OPTIONS.extra_signapk_args
@@ -90,14 +85,16 @@ index 1ea01d7de8..6b452af3b0 100644
        OPTIONS.search_path, OPTIONS.signapk_shared_library_path)
  
 -  cmd = ([OPTIONS.java_path] + OPTIONS.java_args +
--         ["-Djava.library.path=" + java_library_path,
+-         ["--enable-native-access=ALL-UNNAMED",
+-          "-Djava.library.path=" + java_library_path,
 -          "-jar", os.path.join(OPTIONS.search_path, OPTIONS.signapk_path)] +
 -         extra_signapk_args)
 +  use_apksigner = not whole_file and os.getenv("USE_APKSIGNER") != "n"
 +
 +  if use_apksigner:
 +    cmd = ([OPTIONS.java_path] + OPTIONS.java_args +
-+        ["-Djava.library.path=" + java_library_path,
++        ["--enable-native-access=ALL-UNNAMED",
++         "-Djava.library.path=" + java_library_path,
 +        "-jar", os.path.join(OPTIONS.search_path, OPTIONS.apksigner_path),
 +        "sign",
 +        # v4 signing (by design) uses separate .idsig files that break the apexer
@@ -106,13 +103,14 @@ index 1ea01d7de8..6b452af3b0 100644
 +        ] + extra_apksigner_args)
 +  else:
 +    cmd = ([OPTIONS.java_path] + OPTIONS.java_args +
-+           ["-Djava.library.path=" + java_library_path,
++           ["--enable-native-access=ALL-UNNAMED",
++            "-Djava.library.path=" + java_library_path,
 +            "-jar", os.path.join(OPTIONS.search_path, OPTIONS.signapk_path)] +
 +           extra_signapk_args)
    if whole_file:
      cmd.append("-w")
  
-@@ -2570,9 +2587,15 @@ def SignFile(input_name, output_name, key, password, min_api_level=None,
+@@ -2594,9 +2612,15 @@ def SignFile(input_name, output_name, key, password, min_api_level=None,
    if min_sdk_version is not None:
      cmd.extend(["--min-sdk-version", str(min_sdk_version)])
  
@@ -131,7 +129,7 @@ index 1ea01d7de8..6b452af3b0 100644
  
    proc = Run(cmd, stdin=subprocess.PIPE)
    if password is not None:
-@@ -2772,7 +2795,8 @@ def ParseOptions(argv,
+@@ -2798,7 +2822,8 @@ def ParseOptions(argv,
           "java_path=", "java_args=", "android_jar_path=", "public_key_suffix=",
           "private_key_suffix=", "boot_signer_path=", "boot_signer_args=",
           "verity_signer_path=", "verity_signer_args=", "device_specific=",
@@ -141,7 +139,7 @@ index 1ea01d7de8..6b452af3b0 100644
    except getopt.GetoptError as err:
      Usage(docstring)
      print("**", str(err), "**")
-@@ -2792,6 +2816,8 @@ def ParseOptions(argv,
+@@ -2818,6 +2843,8 @@ def ParseOptions(argv,
        OPTIONS.signapk_shared_library_path = a
      elif o in ("--extra_signapk_args",):
        OPTIONS.extra_signapk_args = shlex.split(a)
@@ -150,6 +148,3 @@ index 1ea01d7de8..6b452af3b0 100644
      elif o in ("--aapt2_path",):
        OPTIONS.aapt2_path = a
      elif o in ("--java_path",):
--- 
-2.53.0
-
