@@ -11,7 +11,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_art",
-          "revision": "920b314afb3f0c47687912b2379d0754bfc833b9",
+          "revision": "bf2e4eaed160deaa3092862ad34a1307df076e8d",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -22,10 +22,10 @@
         "active": true
       },
       "lock": {
-        "commit": "920b314afb3f0c47687912b2379d0754bfc833b9",
-        "nix_hash": "sha256-W29a1Bfo1kF57AkDZb2AVUWNR8hbFyv1zl7YYGvx6pE=",
-        "path": "/nix/store/3d2icak4gf58vmcqcxvl4bscb95q377v-platform_art-920b314",
-        "date": 1795936483
+        "commit": "bf2e4eaed160deaa3092862ad34a1307df076e8d",
+        "nix_hash": "sha256-1uGb/WP4i9Q8qTTGQf+RHf05Y+caEOdK//DPE7wIyIs=",
+        "path": "/nix/store/r8psc9vdw4y69rx47cjdxv14xm63mm8z-platform_art-bf2e4ea",
+        "date": 1798060542
       }
     },
     "bionic": {
@@ -38,7 +38,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_bionic",
-          "revision": "6eb0dbfacb67b848b75858a9ca51464c7ffe21c5",
+          "revision": "e1e67306b5636a10336722ae5f1f437f7cbf8eaf",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -49,10 +49,10 @@
         "active": true
       },
       "lock": {
-        "commit": "6eb0dbfacb67b848b75858a9ca51464c7ffe21c5",
-        "nix_hash": "sha256-T85aUC703s9dwbNr1Mbq/yYiwf9hVRBNpoDbf3OiTTA=",
-        "path": "/nix/store/ji911nxdkqz7qhywdp3zdmns7yyfdbz8-platform_bionic-6eb0dbf",
-        "date": 1795943084
+        "commit": "e1e67306b5636a10336722ae5f1f437f7cbf8eaf",
+        "nix_hash": "sha256-ouMZHML0mZoaRNFVGF0w/tblIsQ7eDFFA413gmoZQ3M=",
+        "path": "/nix/store/q692m2dvcz27ch8yfilgydzzdrm4di24-platform_bionic-e1e6730",
+        "date": 1797202901
       }
     },
     "bootable/deprecated-ota": {
@@ -175,7 +175,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/branding",
-          "revision": "c0115f61f1fec0ae4d0a7a7b45d08845c0b8ad8e",
+          "revision": "58d13abcdd7d00bf6b919a53c74991b9c667c357",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -186,10 +186,10 @@
         "active": true
       },
       "lock": {
-        "commit": "c0115f61f1fec0ae4d0a7a7b45d08845c0b8ad8e",
-        "nix_hash": "sha256-LycvQQrcvuf+Y20bZNLq0/y4jR5zb9PV/fi1E2vl8ZI=",
-        "path": "/nix/store/myp2sz280zjinq4ichns3md9pbz4gsf2-branding-c0115f6",
-        "date": 1792394361
+        "commit": "58d13abcdd7d00bf6b919a53c74991b9c667c357",
+        "nix_hash": "sha256-ma6NDnmsGmTxl748b8ZWIOunsDSMu+fJs1ItcbbI1t0=",
+        "path": "/nix/store/sl7gh3fra9gmbii22y143lg5lldxvxra-branding-58d13ab",
+        "date": 1797715789
       }
     },
     "build/blueprint": {
@@ -256,7 +256,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_build",
-          "revision": "34ce5fabd674dbc3d9523ce8cd506df76ee23750",
+          "revision": "b8c4bd1fde9faddc07d1512863457729af188184",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -267,10 +267,10 @@
         "active": true
       },
       "lock": {
-        "commit": "34ce5fabd674dbc3d9523ce8cd506df76ee23750",
-        "nix_hash": "sha256-nn9bxC0fpcEzoN0zKhkbbF9k9EjseO3DsBo4ELmiyrY=",
-        "path": "/nix/store/p8mh4da96zb0fd3zwyrykp7jdp8ikkpx-platform_build-34ce5fa",
-        "date": 1796389355
+        "commit": "b8c4bd1fde9faddc07d1512863457729af188184",
+        "nix_hash": "sha256-EbMNPkMimrLpbKM+GRWK/x1+EWoaeTim9v2s3TZcdyM=",
+        "path": "/nix/store/jw1qw7w6rg1bf79kvrzm645zvj874irq-platform_build-b8c4bd1",
+        "date": 1798060598
       }
     },
     "build/pesto": {
@@ -312,7 +312,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_build_release",
-          "revision": "e34069c528753cb75cf3dd6a86003b9f6215a15e",
+          "revision": "6b8b3af3e27f7c262e0cde64ae8f760a6c310f8c",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -323,10 +323,10 @@
         "active": true
       },
       "lock": {
-        "commit": "e34069c528753cb75cf3dd6a86003b9f6215a15e",
-        "nix_hash": "sha256-PwUtZTJtSVfeX+h8SzAxRi+VxjVy0QWM44Mjr1YPh1M=",
-        "path": "/nix/store/4l4y5czr58mdl0jx9zc7m370ba223ysg-platform_build_release-e34069c",
-        "date": 1796146743
+        "commit": "6b8b3af3e27f7c262e0cde64ae8f760a6c310f8c",
+        "nix_hash": "sha256-zbySep3ZPmLh6toVxaiLOp9MDkUNaaaZ2RSWKOpMoSo=",
+        "path": "/nix/store/f5n8l8fznkackihlfkbz6jkx310m7kjh-platform_build_release-6b8b3af",
+        "date": 1798077851
       }
     },
     "build/soong": {
@@ -350,7 +350,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_build_soong",
-          "revision": "0e53efb248683fa29cf12b68ccb7b891ede7513f",
+          "revision": "1a6ce9ffc233a6730c1045cb55a71ae0c543d036",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -361,10 +361,10 @@
         "active": true
       },
       "lock": {
-        "commit": "0e53efb248683fa29cf12b68ccb7b891ede7513f",
-        "nix_hash": "sha256-RCRbSRhY0fOhkN6+QH+qaYv7FYyHCMb9F0UZh0c0Vn8=",
-        "path": "/nix/store/izbxkdycw3vx08y1y0b8yagyrbmlc6n0-platform_build_soong-0e53efb",
-        "date": 1796532698
+        "commit": "1a6ce9ffc233a6730c1045cb55a71ae0c543d036",
+        "nix_hash": "sha256-Yorx74MoxnrqJfsJSvObDYCwPyPq2L5P/f08ClTQElA=",
+        "path": "/nix/store/8vy0gaa8wva23xkx0gnhm761khc0a897-platform_build_soong-1a6ce9f",
+        "date": 1798060635
       }
     },
     "cts": {
@@ -578,7 +578,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_common",
-          "revision": "1f5ba2671e4b04e3bd8899b3df2c5e30a894b35c",
+          "revision": "ff3f7d8645ecee3b97da9cf7024e264b019f8c41",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -589,10 +589,10 @@
         "active": true
       },
       "lock": {
-        "commit": "1f5ba2671e4b04e3bd8899b3df2c5e30a894b35c",
-        "nix_hash": "sha256-3YF7XDM6xUbxvQnVK8kO518zoDxzi9M+R1S6PtYNsX8=",
-        "path": "/nix/store/1dnnkb5w2k01qy83xrbqbxwj8wz6r91v-device_common-1f5ba26",
-        "date": 1770656331
+        "commit": "ff3f7d8645ecee3b97da9cf7024e264b019f8c41",
+        "nix_hash": "sha256-M/czg3yQcz1Fw300tnx4Ehm728pUt4FLD/3javUkPEI=",
+        "path": "/nix/store/r3fg5agq7df809333c9hf6013xxn72kp-device_common-ff3f7d8",
+        "date": 1798060654
       }
     },
     "device/generic/arm64": {
@@ -846,7 +846,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_akita-kernels_6.1",
-          "revision": "b3d1c4cc871aabeae425f15f68e05b5bbd8ee1c7",
+          "revision": "2e0eadfd980040de361db3b293832ef71978198b",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -857,10 +857,10 @@
         "active": true
       },
       "lock": {
-        "commit": "b3d1c4cc871aabeae425f15f68e05b5bbd8ee1c7",
-        "nix_hash": "sha256-YIz1Bkbnxrmrsm3KhqrLR1ktU3ChdzHju4BCvrbvvfw=",
-        "path": "/nix/store/7lfwcp5y49i9q3abv7784lz6asqn0awx-device_google_akita-kernels_6.1-b3d1c4c",
-        "date": 1796877870
+        "commit": "2e0eadfd980040de361db3b293832ef71978198b",
+        "nix_hash": "sha256-i+DNKYKMeAorafvJJPLZeYrVXh3rT8VMv33UwzxY+cc=",
+        "path": "/nix/store/m330r0llrd5fr8wj6glx7cpvxjrcihnm-device_google_akita-kernels_6.1-2e0eadf",
+        "date": 1798118141
       }
     },
     "device/google/bluejay-kernels/6.1": {
@@ -871,7 +871,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_bluejay-kernels_6.1",
-          "revision": "f0c94cc81563131fddcab424b75a53d4b0c6a049",
+          "revision": "5574c365bbd654be8fed30f91cdc06266eeb468e",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -882,10 +882,10 @@
         "active": true
       },
       "lock": {
-        "commit": "f0c94cc81563131fddcab424b75a53d4b0c6a049",
-        "nix_hash": "sha256-0jOxTS0Jo0ok4m3PaIEFKO8GFAdpJLr6j3FuPtypCXk=",
-        "path": "/nix/store/gn32kr3brpfcvkv3xa0c6s33dfzwpflx-device_google_bluejay-kernels_6.1-f0c94cc",
-        "date": 1796877844
+        "commit": "5574c365bbd654be8fed30f91cdc06266eeb468e",
+        "nix_hash": "sha256-CqaCd6+bU0+52iiUVx0IiJk81mL7beBqxibuZFVztl0=",
+        "path": "/nix/store/f8g06wsgx2m5cphc8lycnp8l8vill181-device_google_bluejay-kernels_6.1-5574c36",
+        "date": 1798118101
       }
     },
     "device/google/caimito-kernels/6.1": {
@@ -896,7 +896,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_caimito-kernels_6.1",
-          "revision": "5f8fcc7a0dc8a4e8f35299fdf0b90f97da0040ec",
+          "revision": "ac3ebedfa1440e3b35ba1510ce39adb81ee54e8c",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -907,10 +907,10 @@
         "active": true
       },
       "lock": {
-        "commit": "5f8fcc7a0dc8a4e8f35299fdf0b90f97da0040ec",
-        "nix_hash": "sha256-Bm49myv5mlESdwZ0etZ7Z45qlRvQlqsvk6IVwesmbsY=",
-        "path": "/nix/store/yzrl80gbqqc0akj2q02m28r5vc6c8qms-device_google_caimito-kernels_6.1-5f8fcc7",
-        "date": 1796878465
+        "commit": "ac3ebedfa1440e3b35ba1510ce39adb81ee54e8c",
+        "nix_hash": "sha256-YvzDhwkCDjdTRpq3fqOWjIUXIsamM6yFz5yyxRnO4Yw=",
+        "path": "/nix/store/szdjm5flq3zrb2qr8r744211vsajdmgz-device_google_caimito-kernels_6.1-ac3ebed",
+        "date": 1798118760
       }
     },
     "device/google/comet-kernels/6.1": {
@@ -921,7 +921,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_comet-kernels_6.1",
-          "revision": "61402acc0f3aeda85c7d43f9eb0294dddca03c92",
+          "revision": "607f00a3e5b72d78f3095daa60f5e547d32834f6",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -932,10 +932,10 @@
         "active": true
       },
       "lock": {
-        "commit": "61402acc0f3aeda85c7d43f9eb0294dddca03c92",
-        "nix_hash": "sha256-0NBMrzmjFAfI4xesxj7COsHuuU8CJmTA0KeVl+JH9/o=",
-        "path": "/nix/store/g111rkj4vzjj3if50sdm4283d1yjx38c-device_google_comet-kernels_6.1-61402ac",
-        "date": 1796878466
+        "commit": "607f00a3e5b72d78f3095daa60f5e547d32834f6",
+        "nix_hash": "sha256-BJx+odU+RHSC9kR6q5VEhvxOk97yI4Y+qnaj9WlhpIo=",
+        "path": "/nix/store/mmah25x9wkd2fzkg00kj2q11qiryyxzs-device_google_comet-kernels_6.1-607f00a",
+        "date": 1798118764
       }
     },
     "device/google/cuttlefish": {
@@ -1030,7 +1030,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_felix-kernels_6.1",
-          "revision": "78d468d0f90c9477359902af568826349291597a",
+          "revision": "61b9a9d043394db04989c41a6336fbc274e5c22b",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1041,10 +1041,10 @@
         "active": true
       },
       "lock": {
-        "commit": "78d468d0f90c9477359902af568826349291597a",
-        "nix_hash": "sha256-luiekNApoavGovwGLyM+Ko9nggmkanA3W8CqFru4zbc=",
-        "path": "/nix/store/84zwlsjp9ssdbjd56rzd0hs2h58rvpkq-device_google_felix-kernels_6.1-78d468d",
-        "date": 1796877863
+        "commit": "61b9a9d043394db04989c41a6336fbc274e5c22b",
+        "nix_hash": "sha256-HK8Y/lfS89qXHF0as+2hz3q+zFcxVjM+87qgsrC5Pgo=",
+        "path": "/nix/store/13bz5958f0pg3h5vb41ddjvwgf7nx5rg-device_google_felix-kernels_6.1-61b9a9d",
+        "date": 1798118129
       }
     },
     "device/google/laguna-kernels/6.18": {
@@ -1055,7 +1055,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_laguna-kernels_6.18",
-          "revision": "2d3075e9041f6cb67925d8d4b27a9da936e59176",
+          "revision": "acf1fc76a5808df33f65ae95d582a45009e12759",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1066,10 +1066,10 @@
         "active": true
       },
       "lock": {
-        "commit": "2d3075e9041f6cb67925d8d4b27a9da936e59176",
-        "nix_hash": "sha256-Mhzxykm/8Y/V3GRQ1hoMdS508QFgwlP8waXJLdeLH2U=",
-        "path": "/nix/store/rfqgsh0jwfl4a4c8x71a1ph0srq759pa-device_google_laguna-kernels_6.18-2d3075e",
-        "date": 1796874539
+        "commit": "acf1fc76a5808df33f65ae95d582a45009e12759",
+        "nix_hash": "sha256-qQqvTQHCX1kAW76FEmDF7a9Z2q7Vb4cfeBsTjPQalaw=",
+        "path": "/nix/store/g7s27x8a4jd6amlg6v0305zidxnckpyd-device_google_laguna-kernels_6.18-acf1fc7",
+        "date": 1798229841
       }
     },
     "device/google/lynx-kernels/6.1": {
@@ -1080,7 +1080,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_lynx-kernels_6.1",
-          "revision": "21b7b9b12e01c4d7eb072d6f30451745b5668dda",
+          "revision": "6891091f2d81c315e3d03b2383773d5875eec163",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1091,10 +1091,10 @@
         "active": true
       },
       "lock": {
-        "commit": "21b7b9b12e01c4d7eb072d6f30451745b5668dda",
-        "nix_hash": "sha256-7ZRnwhREdFTMfRbztOM4I8hoby1QZjsgTA11yn+5TwM=",
-        "path": "/nix/store/mn7641qqi33sx8yiza0f2hg6zc98fn32-device_google_lynx-kernels_6.1-21b7b9b",
-        "date": 1796877858
+        "commit": "6891091f2d81c315e3d03b2383773d5875eec163",
+        "nix_hash": "sha256-uMCCsPaipusVbeeVgMnQq4OXC5ZkcVP4/m8IqJalVdI=",
+        "path": "/nix/store/sh41gl6aqc168cdjc5cyvcly0al3ggi7-device_google_lynx-kernels_6.1-6891091",
+        "date": 1798118120
       }
     },
     "device/google/pantah-kernels/6.1": {
@@ -1105,7 +1105,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_pantah-kernels_6.1",
-          "revision": "78129e033fb03c5808c5fc7c4da4f3d8228455d6",
+          "revision": "c561b3d13b755cbc27d1d58fb0a8751473fac089",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1116,10 +1116,10 @@
         "active": true
       },
       "lock": {
-        "commit": "78129e033fb03c5808c5fc7c4da4f3d8228455d6",
-        "nix_hash": "sha256-f6QnM25ALZEeF4ECYerIbfsLAL1M/Qj0ZFdBGxXHXyc=",
-        "path": "/nix/store/96jbpzh4fahfx5b2l4isl2lgmds2l99k-device_google_pantah-kernels_6.1-78129e0",
-        "date": 1796877854
+        "commit": "c561b3d13b755cbc27d1d58fb0a8751473fac089",
+        "nix_hash": "sha256-eI+06Kq+qYjM/X2fjMazvBrffSnSL0zl2XqAhrZogbk=",
+        "path": "/nix/store/pfllc93kxpck2bhfi1zpb8v7a3an782p-device_google_pantah-kernels_6.1-c561b3d",
+        "date": 1798118109
       }
     },
     "device/google/pixel-kernels/6.18": {
@@ -1155,7 +1155,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_raviole-kernels_6.1",
-          "revision": "995bb65bba500297ad2fe73512e0169478912ee5",
+          "revision": "e9fbd463315c3366fd8641e155b650e05018221f",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1166,10 +1166,10 @@
         "active": true
       },
       "lock": {
-        "commit": "995bb65bba500297ad2fe73512e0169478912ee5",
-        "nix_hash": "sha256-TWfB0gjj2UEd0QR+N45n0jLReGAIjMKWjX9CHSby408=",
-        "path": "/nix/store/brgibd39wzfsqd5dccfdgd30hbzw2x9y-device_google_raviole-kernels_6.1-995bb65",
-        "date": 1796877841
+        "commit": "e9fbd463315c3366fd8641e155b650e05018221f",
+        "nix_hash": "sha256-AKQ9Tx1oCWxUdfJRyd1yAK9tyPYR5TxSwxR0Pz+pUsM=",
+        "path": "/nix/store/5l0zx66cmgqf840kxbsqkvbrj4f3cij1-device_google_raviole-kernels_6.1-e9fbd46",
+        "date": 1798118092
       }
     },
     "device/google/sdv": {
@@ -1236,7 +1236,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_shusky-kernels_6.1",
-          "revision": "970eeb9fc90419609cd918630fc2b7161062ff01",
+          "revision": "255e4fd118edc613b65d8b7a4c7fa58f7a0dda19",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1247,10 +1247,10 @@
         "active": true
       },
       "lock": {
-        "commit": "970eeb9fc90419609cd918630fc2b7161062ff01",
-        "nix_hash": "sha256-9YjLMSCPHBYR2GeFbJZ+KrItXYpdvntrgSnWAPPi48g=",
-        "path": "/nix/store/a1a1yw6l9vm94sx9ssmvd0vf335pimrd-device_google_shusky-kernels_6.1-970eeb9",
-        "date": 1796877867
+        "commit": "255e4fd118edc613b65d8b7a4c7fa58f7a0dda19",
+        "nix_hash": "sha256-RPsPNojLM/rEX5L/cPrOu8nBcq85cJFPERD1g/RHY2A=",
+        "path": "/nix/store/dhn30z0mr599ln655dcd4hqgign9zjca-device_google_shusky-kernels_6.1-255e4fd",
+        "date": 1798118137
       }
     },
     "device/google/spacecraft-kernels/6.18": {
@@ -1261,7 +1261,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_spacecraft-kernels_6.18",
-          "revision": "173fc1c093fcc4b6c7a76e298efa2dc2357eee85",
+          "revision": "f17cdffeb1eee51b4620058a93ecd2731cd49788",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1272,10 +1272,10 @@
         "active": true
       },
       "lock": {
-        "commit": "173fc1c093fcc4b6c7a76e298efa2dc2357eee85",
-        "nix_hash": "sha256-d/XYJb4mgRl0frc1iTcaxxHqmVzGGV8Z1+bSBJyGimo=",
-        "path": "/nix/store/my8z8vfhpwwn1m1l83xmxb305pk2pnxa-device_google_spacecraft-kernels_6.18-173fc1c",
-        "date": 1796874536
+        "commit": "f17cdffeb1eee51b4620058a93ecd2731cd49788",
+        "nix_hash": "sha256-Vu/loAkfWPoT4rMs72Tnvc4AHPW5tvWMHI3tySj+j1U=",
+        "path": "/nix/store/gah5xmj6rlqbq6vcja16dha12fszirv8-device_google_spacecraft-kernels_6.18-f17cdff",
+        "date": 1798229829
       }
     },
     "device/google/stallion-kernels/6.1": {
@@ -1286,7 +1286,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_stallion-kernels_6.1",
-          "revision": "5efbf420e6451616eeff769fdb94261e8f5e1dc6",
+          "revision": "04e1ce34ba8049a3000c77b7edeafbd8d170ff01",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1297,10 +1297,10 @@
         "active": true
       },
       "lock": {
-        "commit": "5efbf420e6451616eeff769fdb94261e8f5e1dc6",
-        "nix_hash": "sha256-ck4R8HQ/kuMCZk9NeJjc+PRdsFvJLVElCmuKJC0BXfk=",
-        "path": "/nix/store/gb7wy88vy83ps3s6w63y9sd2vfj4rplf-device_google_stallion-kernels_6.1-5efbf42",
-        "date": 1796878467
+        "commit": "04e1ce34ba8049a3000c77b7edeafbd8d170ff01",
+        "nix_hash": "sha256-kDQ78xnMSuDWNQbRb3YpeK8sG0s6cxh1LbUeV2xIkm0=",
+        "path": "/nix/store/dx6n9a3bbg5ysc10d8f2h76c1y8f9h30-device_google_stallion-kernels_6.1-04e1ce3",
+        "date": 1798118770
       }
     },
     "device/google/tangorpro-kernels/6.1": {
@@ -1311,7 +1311,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_tangorpro-kernels_6.1",
-          "revision": "07d0d486ee4e6746b087a25beeae1cd54efb4c8e",
+          "revision": "25b5d44504529f8b32af2c2170c9499bc2a68dea",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1322,10 +1322,10 @@
         "active": true
       },
       "lock": {
-        "commit": "07d0d486ee4e6746b087a25beeae1cd54efb4c8e",
-        "nix_hash": "sha256-DluZpouylmfF/hYyQ3h1drHcF0UEDun62f92Y9iHY48=",
-        "path": "/nix/store/dkq4kk4gda3pz017adgqii5mia48fv8z-device_google_tangorpro-kernels_6.1-07d0d48",
-        "date": 1796877860
+        "commit": "25b5d44504529f8b32af2c2170c9499bc2a68dea",
+        "nix_hash": "sha256-Pwo0Jts/omwlLWS2F5NZEG+NE/TWoH2qYOPtZVvsbJs=",
+        "path": "/nix/store/ah7fkjj3si89lmksf3c8cvyd4a0f2byd-device_google_tangorpro-kernels_6.1-25b5d44",
+        "date": 1798118125
       }
     },
     "device/google/tegu-kernels/6.1": {
@@ -1336,7 +1336,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/device_google_tegu-kernels_6.1",
-          "revision": "76f0906225315752b849720d7f7c73fe1effb445",
+          "revision": "f9d8b66e05ca3cf9ec8195d48335a95b598f9ab3",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1347,10 +1347,10 @@
         "active": true
       },
       "lock": {
-        "commit": "76f0906225315752b849720d7f7c73fe1effb445",
-        "nix_hash": "sha256-JOUWyR94rH+kX76T8zUoPCOT821jVuzsBCtMWyz7y9M=",
-        "path": "/nix/store/v5475rgf8l5v8kdh3mn7sh4dc5q7rpm9-device_google_tegu-kernels_6.1-76f0906",
-        "date": 1796878466
+        "commit": "f9d8b66e05ca3cf9ec8195d48335a95b598f9ab3",
+        "nix_hash": "sha256-CN4aAgcj/bS/dCMyevHSIwTT+COK099cid15AogzPBk=",
+        "path": "/nix/store/acbwygmfpq144yz87c8fqj3cvcrp1z4s-device_google_tegu-kernels_6.1-f9d8b66",
+        "date": 1798118767
       }
     },
     "device/google_car": {
@@ -1635,7 +1635,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_external_Camera",
-          "revision": "aa504cf069eee8ac16138c059b32968929855628",
+          "revision": "14065b9ad29407db84d1cb4b1765ab604d1a94f8",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -1646,10 +1646,10 @@
         "active": true
       },
       "lock": {
-        "commit": "aa504cf069eee8ac16138c059b32968929855628",
-        "nix_hash": "sha256-PDrTBCdx3xbBtvZ5eORWR+YDNm0/S43GipWpfkZUXdE=",
-        "path": "/nix/store/iwv2h0h0a2ahxm7laxaq2k06yncrysmm-platform_external_Camera-aa504cf",
-        "date": 1795218346
+        "commit": "14065b9ad29407db84d1cb4b1765ab604d1a94f8",
+        "nix_hash": "sha256-9iIxymA6IUmGmugfEukDirUuMLoPzG78IJP/77JTokA=",
+        "path": "/nix/store/jliv39iyqda5dw8ixibqm733b610pbpm-platform_external_Camera-14065b9",
+        "date": 1797231727
       }
     },
     "external/FP16": {
@@ -4665,8 +4665,8 @@
         "linkfiles": [],
         "copyfiles": [],
         "repo_ref": {
-          "repo_url": "https://android.googlesource.com/platform/external/exfatprogs",
-          "revision": "4dcfc0a3580554146aefa6523724483772f71f1d",
+          "repo_url": "https://github.com/GrapheneOS/platform_external_exfatprogs",
+          "revision": "65055462e48848413560964ecdb11072ea1b594c",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -4677,10 +4677,10 @@
         "active": true
       },
       "lock": {
-        "commit": "4dcfc0a3580554146aefa6523724483772f71f1d",
-        "nix_hash": "sha256-kmJKJ5J+zGaut3seMiSe2qVuTG8dSIgkqDGzoIybQPM=",
-        "path": "/nix/store/l5yyw2f2rccgb26yl41bmgsiyxm905g9-exfatprogs-4dcfc0a",
-        "date": 1782339239
+        "commit": "65055462e48848413560964ecdb11072ea1b594c",
+        "nix_hash": "sha256-2Ffh3bCQFOZdnl6kvx4Gpm7U8GObvefQnfks0hjKKx4=",
+        "path": "/nix/store/xpqahyw5kvigxpv9agi54355klhccdnd-platform_external_exfatprogs-6505546",
+        "date": 1797805607
       }
     },
     "external/exoplayer": {
@@ -6157,7 +6157,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/hardened_malloc",
-          "revision": "d84693b1e0cf48f1308d672da9824205a967d97b",
+          "revision": "caa826e2fa07c731d599dc47ed1814b5c08cdd97",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -6168,10 +6168,10 @@
         "active": true
       },
       "lock": {
-        "commit": "d84693b1e0cf48f1308d672da9824205a967d97b",
-        "nix_hash": "sha256-cmqvmojKT4O9ykKMStNr2z+7jFljmoePGJT4qT9Fu+o=",
-        "path": "/nix/store/0qapjcq55zbcmh2c4bwi1zjrj4vnhnr5-hardened_malloc-d84693b",
-        "date": 1796321081
+        "commit": "caa826e2fa07c731d599dc47ed1814b5c08cdd97",
+        "nix_hash": "sha256-16eFIr2pFhPsfUQfMneuHy/77c7E47D1ne9Qh9shB18=",
+        "path": "/nix/store/csshm3f83wa2gwdlkw6lmr5z8zsglxyj-hardened_malloc-caa826e",
+        "date": 1797716074
       }
     },
     "external/harfbuzz_ng": {
@@ -15832,7 +15832,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://gitlab.com/grapheneos/platform_external_vanadium",
-          "revision": "382144562b0e6c4ee1d7573099fb3d5ad1d875c3",
+          "revision": "0bf5c966efc7aed7fc37137ecf68f520ae8d640b",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -15843,10 +15843,10 @@
         "active": true
       },
       "lock": {
-        "commit": "382144562b0e6c4ee1d7573099fb3d5ad1d875c3",
-        "nix_hash": "sha256-qfniwO7fljf2H0vhkc7dGsURUmVvxpbeRHWQ36VpNSY=",
-        "path": "/nix/store/ds7saf1wnj48jzmh0v0p7d3m05jq600p-platform_external_vanadium-3821445",
-        "date": 1796787314
+        "commit": "0bf5c966efc7aed7fc37137ecf68f520ae8d640b",
+        "nix_hash": "sha256-I6xh9DYgFSr699LlmsnLC/qEqC8Cp5sD5JYhmcJk2PU=",
+        "path": "/nix/store/0khf1ixfja8d0njsmzwdsh1vb02pqj3j-platform_external_vanadium-0bf5c96",
+        "date": 1797576550
       }
     },
     "external/vboot_reference": {
@@ -16345,8 +16345,8 @@
         "linkfiles": [],
         "copyfiles": [],
         "repo_ref": {
-          "repo_url": "https://android.googlesource.com/platform/external/wpa_supplicant_8",
-          "revision": "8b896aedfa40e5edda73cf2c2a070c93191fbb58",
+          "repo_url": "https://github.com/GrapheneOS/platform_external_wpa_supplicant_8",
+          "revision": "99d9587405490e429c9278d07ec10c099491e863",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -16357,10 +16357,10 @@
         "active": true
       },
       "lock": {
-        "commit": "8b896aedfa40e5edda73cf2c2a070c93191fbb58",
-        "nix_hash": "sha256-DFQnCh+incR1s9sFSZ6mgDIk9BQwwupS0lWgErM24qk=",
-        "path": "/nix/store/bb4sm7c82c1g69lncpjqwfaqjgwwhvbk-wpa_supplicant_8-8b896ae",
-        "date": 1795119523
+        "commit": "99d9587405490e429c9278d07ec10c099491e863",
+        "nix_hash": "sha256-P1yYAm7idmvCJWrN7IieuLepPtSgwRlCySDWbRxaTIo=",
+        "path": "/nix/store/fljz45p81b2j9rhph441zkp4ggm9y9bf-platform_external_wpa_supplicant_8-99d9587",
+        "date": 1798060697
       }
     },
     "external/wuffs-mirror-release-c": {
@@ -16703,7 +16703,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_frameworks_base",
-          "revision": "db7d7a29163c7051245f82f7fe3ffbe54950c770",
+          "revision": "ae5d4a1ede2aba811e2dafb77df9f39bf0d702f6",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -16714,10 +16714,10 @@
         "active": true
       },
       "lock": {
-        "commit": "db7d7a29163c7051245f82f7fe3ffbe54950c770",
-        "nix_hash": "sha256-Fdesu9y8VVdSHrdJ8JgktV3TCMpPq3yuij7ljG9z3x8=",
-        "path": "/nix/store/f9wybbka831dmybxyc0rh2a4cmq960zb-platform_frameworks_base-db7d7a2",
-        "date": 1796840441
+        "commit": "ae5d4a1ede2aba811e2dafb77df9f39bf0d702f6",
+        "nix_hash": "sha256-3yg5/3CjtXuS5C5RHMlUnwD3WQwp105lqaSfrxozWc0=",
+        "path": "/nix/store/3i0m4i3pap3rava6dl98jzwpy5jim7wx-platform_frameworks_base-ae5d4a1",
+        "date": 1798306810
       }
     },
     "frameworks/compile/libbcc": {
@@ -17118,7 +17118,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_frameworks_native",
-          "revision": "29ef5bb0d8a1f4448e844c8b4940764d53138d66",
+          "revision": "7c59d3601fb8edc8308e4debeea29b2038a261d1",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -17129,10 +17129,10 @@
         "active": true
       },
       "lock": {
-        "commit": "29ef5bb0d8a1f4448e844c8b4940764d53138d66",
-        "nix_hash": "sha256-j9qqcCwxgkqLqNVkGzqvP9itCKndJLSuu672rcaS7+4=",
-        "path": "/nix/store/ar8n2pad982rnp60ambc775dw8124ndq-platform_frameworks_native-29ef5bb",
-        "date": 1796678687
+        "commit": "7c59d3601fb8edc8308e4debeea29b2038a261d1",
+        "nix_hash": "sha256-k6mc1YMARZZOGtgfz0r0nfcY7Qkwe4bo41LHNFH2ZGI=",
+        "path": "/nix/store/zdlgc1p1i5nn41xf0h0vv9spjsa8arb9-platform_frameworks_native-7c59d36",
+        "date": 1798063968
       }
     },
     "frameworks/opt/bitmap": {
@@ -17481,7 +17481,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_frameworks_opt_telephony",
-          "revision": "3ca6e32e10e46014819e0dd60cb703accd69462c",
+          "revision": "45c0b0e6ab49a881c309f264bb1c1ba764fbd434",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -17492,10 +17492,10 @@
         "active": true
       },
       "lock": {
-        "commit": "3ca6e32e10e46014819e0dd60cb703accd69462c",
-        "nix_hash": "sha256-/lYM7WnTUtip0eaptS0h+SKHkvhYvcG1kBoz/2lpghM=",
-        "path": "/nix/store/h2jz8xfpg20jzq1yi27r77cmpynpqjzl-platform_frameworks_opt_telephony-3ca6e32",
-        "date": 1796309402
+        "commit": "45c0b0e6ab49a881c309f264bb1c1ba764fbd434",
+        "nix_hash": "sha256-uNoGeuatDx7GeTLMPDXccHDNywbzYoSS79DMRVzAoRo=",
+        "path": "/nix/store/5cn7iaclisjhm828vmprhpg7y3s3al0p-platform_frameworks_opt_telephony-45c0b0e",
+        "date": 1798063991
       }
     },
     "frameworks/opt/timezonepicker": {
@@ -18059,8 +18059,8 @@
         "linkfiles": [],
         "copyfiles": [],
         "repo_ref": {
-          "repo_url": "https://android.googlesource.com/platform/hardware/qcom/wlan",
-          "revision": "d505c0672c66e93a7b4fd8ba2c273a0e850c261b",
+          "repo_url": "https://github.com/GrapheneOS/platform_hardware_qcom_wlan",
+          "revision": "312e17779a8b3b94aeb610cee5ba7d6a9985db08",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -18071,10 +18071,10 @@
         "active": true
       },
       "lock": {
-        "commit": "d505c0672c66e93a7b4fd8ba2c273a0e850c261b",
-        "nix_hash": "sha256-+QG/75z2bCAln2uO34DRkhXDXh6Hi5Lzd4aEDaUbmFs=",
-        "path": "/nix/store/xgjdv0j4qhkf8qyy5cjjlzvjzaz0kacb-wlan-d505c06",
-        "date": 1787696845
+        "commit": "312e17779a8b3b94aeb610cee5ba7d6a9985db08",
+        "nix_hash": "sha256-wJ8K0LpKRkhJpw43ZfNAr0KR+apuYTdsSDXW6j77USg=",
+        "path": "/nix/store/izp31vdlmjvchrzqccqilag5jh38hvxd-platform_hardware_qcom_wlan-312e177",
+        "date": 1798064481
       }
     },
     "hardware/ril": {
@@ -18467,7 +18467,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/kernel_prebuilts_6.18_arm64",
-          "revision": "3e7671e880386a1f2c969978209941a92970048b",
+          "revision": "7d8bac7ef51c336d80186b3398f1dffd2e56c012",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -18478,10 +18478,10 @@
         "active": true
       },
       "lock": {
-        "commit": "3e7671e880386a1f2c969978209941a92970048b",
-        "nix_hash": "sha256-j8z0MxO3ijRoj3LL7JonZzhPJJ/QP/j8OlSZaL18V2M=",
-        "path": "/nix/store/gykrcp2rh6fd0p7nxwdpw83wwrpy9iqm-kernel_prebuilts_6.18_arm64-3e7671e",
-        "date": 1796873070
+        "commit": "7d8bac7ef51c336d80186b3398f1dffd2e56c012",
+        "nix_hash": "sha256-M2CVd4l8UGF9TBZStp5I4aygWGV+NGmlHd5Y9eCCMQ8=",
+        "path": "/nix/store/gqss3fzkfwfk9vblhxmqid8lpdr7aq20-kernel_prebuilts_6.18_arm64-7d8bac7",
+        "date": 1798222084
       }
     },
     "kernel/prebuilts/6.18/x86_64": {
@@ -18494,7 +18494,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/kernel_prebuilts_6.18_x86-64",
-          "revision": "fb91b3fad91b441a4302d1b967c6e61608f481c5",
+          "revision": "3bfa53ba659e9f3b11277004f46aad85b8ca1d4e",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -18505,10 +18505,10 @@
         "active": true
       },
       "lock": {
-        "commit": "fb91b3fad91b441a4302d1b967c6e61608f481c5",
-        "nix_hash": "sha256-aBx5tN03ncsQdAJ2H7F67oBP3siniUISUqXRYWWnZBg=",
-        "path": "/nix/store/ba66iiw5rq7h4w1pvl17fjdxampzkpaj-kernel_prebuilts_6.18_x86-64-fb91b3f",
-        "date": 1796873074
+        "commit": "3bfa53ba659e9f3b11277004f46aad85b8ca1d4e",
+        "nix_hash": "sha256-cxQiTCj2lDfvU8BoxyUZQ7jKzaK07dqLpbEeYJ8b03k=",
+        "path": "/nix/store/62i2fjrag6rp83vv8l59b2q3ya7y8d8h-kernel_prebuilts_6.18_x86-64-3bfa53b",
+        "date": 1798222086
       }
     },
     "kernel/prebuilts/6.6/arm64": {
@@ -18764,7 +18764,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/kernel_prebuilts_common-modules_virtual-device_6.18_arm64",
-          "revision": "bc1652bcad7efc89f94812fbfe33666fb8dd8afc",
+          "revision": "bffb57a7e1851710649f74cdcd98102907179fb8",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -18775,10 +18775,10 @@
         "active": true
       },
       "lock": {
-        "commit": "bc1652bcad7efc89f94812fbfe33666fb8dd8afc",
-        "nix_hash": "sha256-uv7jMz9oxHeHrFjqBHBT1S9vxQPaVmTZfjFOIf9Nlv8=",
-        "path": "/nix/store/q97rlpl0ja5mmbvfbk18qn6m5cncf1fc-kernel_prebuilts_common-modules_virtual-device_6.18_arm64-bc1652b",
-        "date": 1796873076
+        "commit": "bffb57a7e1851710649f74cdcd98102907179fb8",
+        "nix_hash": "sha256-cUNR1530IIp0PF1tXLUEyPuRXs/GuQCNtLq/OsUYvK0=",
+        "path": "/nix/store/6kk2w75yb2p4wnh4pm43s54alqqcqk2k-kernel_prebuilts_common-modules_virtual-device_6.18_arm64-bffb57a",
+        "date": 1798222088
       }
     },
     "kernel/prebuilts/common-modules/virtual-device/6.18/x86-64": {
@@ -18791,7 +18791,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/kernel_prebuilts_common-modules_virtual-device_6.18_x86-64",
-          "revision": "08f17a3677d457f2fc1ec58e5997f9326e196b69",
+          "revision": "f62cb82962ffdce03854eb2cafdcae95880de92a",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -18802,10 +18802,10 @@
         "active": true
       },
       "lock": {
-        "commit": "08f17a3677d457f2fc1ec58e5997f9326e196b69",
-        "nix_hash": "sha256-mvZ009QWFM/Tr0cvnJ5oBmdCmhcF8vCr24OPf1J4rqU=",
-        "path": "/nix/store/d1kviy4qcs30i4zsbwslw64vr1dklf3k-kernel_prebuilts_common-modules_virtual-device_6.18_x86-64-08f17a3",
-        "date": 1796873079
+        "commit": "f62cb82962ffdce03854eb2cafdcae95880de92a",
+        "nix_hash": "sha256-W3rKj94fMMvItFx4kzIxdvwO3g42femRoMku5Hbgeqw=",
+        "path": "/nix/store/6kz95vimh6pl4s5f61nivci2k05nkp2v-kernel_prebuilts_common-modules_virtual-device_6.18_x86-64-f62cb82",
+        "date": 1798222091
       }
     },
     "kernel/prebuilts/common-modules/virtual-device/6.6/arm64": {
@@ -19367,7 +19367,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_apps_CarrierConfig2",
-          "revision": "9d56beab5824252e6fcdd09c04726d276343b247",
+          "revision": "930e9362b943a6f6afc5cf3899ece9ba4f848920",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -19378,10 +19378,10 @@
         "active": true
       },
       "lock": {
-        "commit": "9d56beab5824252e6fcdd09c04726d276343b247",
-        "nix_hash": "sha256-akUwDIJILgstmGXIrsShfKNo7TDM43SGIFB48+DEYq0=",
-        "path": "/nix/store/gxc7vz0sqgwivl6iwz11gj1w05iw43na-platform_packages_apps_CarrierConfig2-9d56bea",
-        "date": 1783950846
+        "commit": "930e9362b943a6f6afc5cf3899ece9ba4f848920",
+        "nix_hash": "sha256-RFum9ktJ3rcrBJ0KJ+uoZl1UQDWp3kZcDdap+Gnfd4c=",
+        "path": "/nix/store/di33mha5xz1km3v6yid8m36pza8zzngq-platform_packages_apps_CarrierConfig2-930e936",
+        "date": 1798064503
       }
     },
     "packages/apps/CellBroadcastReceiver": {
@@ -19585,7 +19585,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_apps_Dialer",
-          "revision": "f0e42b72edc371ce0d38d1a4e6596c610f157cce",
+          "revision": "64cdb5a3ddcc413d8543362edeaf4ada55727b87",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -19596,10 +19596,10 @@
         "active": true
       },
       "lock": {
-        "commit": "f0e42b72edc371ce0d38d1a4e6596c610f157cce",
-        "nix_hash": "sha256-PMBVb11LzFiqGctsvLW22AM1Ak2uFHMNJzl/UHXXiQU=",
-        "path": "/nix/store/jqpd9nwvaixx6aj24v2dqjlsnbnj1vqp-platform_packages_apps_Dialer-f0e42b7",
-        "date": 1793524817
+        "commit": "64cdb5a3ddcc413d8543362edeaf4ada55727b87",
+        "nix_hash": "sha256-68L1G3evf2sZca7B4PjLx8E227hXj3nDADUCZzgrnKQ=",
+        "path": "/nix/store/9zn9ljvwm3iznrbdjl5y4yf459byv09w-platform_packages_apps_Dialer-64cdb5a",
+        "date": 1797127055
       }
     },
     "packages/apps/DocumentsUI": {
@@ -20045,7 +20045,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_apps_NetworkLocation",
-          "revision": "894f4083b3b28b132e323bc6121479313b7ab35f",
+          "revision": "5d3ebf5e777affd14f30c4db90589d5817be243d",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -20056,10 +20056,10 @@
         "active": true
       },
       "lock": {
-        "commit": "894f4083b3b28b132e323bc6121479313b7ab35f",
-        "nix_hash": "sha256-yO7kWhZwUoWgoVSBkxt42vCEQzAXr+uQX//iF8EaZns=",
-        "path": "/nix/store/1a1m9c71h3vlyg1hna7gqxrzx26i7fz3-platform_packages_apps_NetworkLocation-894f408",
-        "date": 1788876274
+        "commit": "5d3ebf5e777affd14f30c4db90589d5817be243d",
+        "nix_hash": "sha256-iTNuxrjQh3mY2ai1yBb/2pTx+EvCL8Dqc+IxsehgS20=",
+        "path": "/nix/store/d84bdzp296r662w4jmwihj61whyizdnx-platform_packages_apps_NetworkLocation-5d3ebf5",
+        "date": 1798261102
       }
     },
     "packages/apps/OnDeviceAppPrediction": {
@@ -20373,7 +20373,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_apps_Settings",
-          "revision": "6dbab284ea1c3794985050f798b09195f0cdc10e",
+          "revision": "fd89bb24ce57eac7dceb74f2bf2a9b9f8deefdc7",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -20384,10 +20384,10 @@
         "active": true
       },
       "lock": {
-        "commit": "6dbab284ea1c3794985050f798b09195f0cdc10e",
-        "nix_hash": "sha256-L7slKJTkb4P/p3N41gWW7oEacjiMyz4HnT5JSIxAGr0=",
-        "path": "/nix/store/k8x0v4l8y4grrjdjhhcf26wx5gnhpvkl-platform_packages_apps_Settings-6dbab28",
-        "date": 1796840287
+        "commit": "fd89bb24ce57eac7dceb74f2bf2a9b9f8deefdc7",
+        "nix_hash": "sha256-w8g2K+eLuHjxfzAMYyCNjdHnIUpoC7keY0FNcnXR12w=",
+        "path": "/nix/store/qadjz5p0v3ysbvzqnhlwk3c02a9xf506-platform_packages_apps_Settings-fd89bb2",
+        "date": 1798064516
       }
     },
     "packages/apps/SettingsIntelligence": {
@@ -20644,7 +20644,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_apps_ThemePicker",
-          "revision": "2ff7c3cd5ce2d22dd8825de1a940edac224207d7",
+          "revision": "a2d2a997552fd402275c663040f27d9e25f3e8f0",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -20655,10 +20655,10 @@
         "active": true
       },
       "lock": {
-        "commit": "2ff7c3cd5ce2d22dd8825de1a940edac224207d7",
-        "nix_hash": "sha256-LTwEgFtnbn65c4MmkLBIf+bT574YyB4WPFNX4EnaAuo=",
-        "path": "/nix/store/fadc1mx4lazi4j62bcx4p3ddibh5v9r1-platform_packages_apps_ThemePicker-2ff7c3c",
-        "date": 1796270053
+        "commit": "a2d2a997552fd402275c663040f27d9e25f3e8f0",
+        "nix_hash": "sha256-1s4bYgzzG85kH9xNERJksF7GBID+8tSd5IJD/jEdn+U=",
+        "path": "/nix/store/zwdl0wfic454pa13vjv53qz1x6mmby7r-platform_packages_apps_ThemePicker-a2d2a99",
+        "date": 1797033377
       }
     },
     "packages/apps/Traceur": {
@@ -20778,7 +20778,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_apps_Updater",
-          "revision": "bfe6ad3f57b7bc4271244b2ab6069698b5975748",
+          "revision": "f86bb4582e505a1b6be576ca3f15dc12d5776683",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -20789,10 +20789,10 @@
         "active": true
       },
       "lock": {
-        "commit": "bfe6ad3f57b7bc4271244b2ab6069698b5975748",
-        "nix_hash": "sha256-2jHGWCQ+EDAenHz/rCU+Mdj1x3n5z5CxkA3UeJoUnIw=",
-        "path": "/nix/store/b7kjd8yhgn1ra675ia513s70cl66sbrl-platform_packages_apps_Updater-bfe6ad3",
-        "date": 1793080439
+        "commit": "f86bb4582e505a1b6be576ca3f15dc12d5776683",
+        "nix_hash": "sha256-zc0YUVGbTKbehrAJQ4eoCmfENr8Zc7BJ60Fe7vTTk0E=",
+        "path": "/nix/store/8wq773rgfazs141zs8q4akxarflgy049-platform_packages_apps_Updater-f86bb45",
+        "date": 1797546256
       }
     },
     "packages/apps/VirtualGamepad": {
@@ -20997,7 +20997,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_modules_Bluetooth",
-          "revision": "ea75f6c74ae4bc81ba8aa85b0b012a84db7b9823",
+          "revision": "e549519bdfe7bb014b02c6e1020cd3d7bd47e279",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -21008,10 +21008,10 @@
         "active": true
       },
       "lock": {
-        "commit": "ea75f6c74ae4bc81ba8aa85b0b012a84db7b9823",
-        "nix_hash": "sha256-i5CVRKLgWOYarUYctaf5gO9+fmJakRt+mSCL4pQL9d0=",
-        "path": "/nix/store/qh903fyb4jnj9dbiidgsz1cdbjj4mw40-platform_packages_modules_Bluetooth-ea75f6c",
-        "date": 1796111148
+        "commit": "e549519bdfe7bb014b02c6e1020cd3d7bd47e279",
+        "nix_hash": "sha256-lU9XPKJBkk4ckKRAM2DYq4GWIQZYrSdXpblEDjct6Ks=",
+        "path": "/nix/store/wmj2smfkkmmjpai1wsqpsd39knhp54j5-platform_packages_modules_Bluetooth-e549519",
+        "date": 1798102014
       }
     },
     "packages/modules/CaptivePortalLogin": {
@@ -21385,7 +21385,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_modules_HealthFitness",
-          "revision": "dd7ca86bee6f18910899515218ad90c0dab4dc50",
+          "revision": "f2b3977db438e905a916d0ee7e9f34e141740be6",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -21396,10 +21396,10 @@
         "active": true
       },
       "lock": {
-        "commit": "dd7ca86bee6f18910899515218ad90c0dab4dc50",
-        "nix_hash": "sha256-BvWbHbcVz/Dv9Fd2YCQRbghzu+d+r93RonTv+0LY9DI=",
-        "path": "/nix/store/630as9ccq7vbss702vcmbslb5gyifp26-platform_packages_modules_HealthFitness-dd7ca86",
-        "date": 1793355216
+        "commit": "f2b3977db438e905a916d0ee7e9f34e141740be6",
+        "nix_hash": "sha256-j/UGwe+XXz44lpDU62z6hObnMvKwe1lVByeGanXszzA=",
+        "path": "/nix/store/gn2ca7mg9617kb8r30i2zlhpxbl50qav-platform_packages_modules_HealthFitness-f2b3977",
+        "date": 1797999234
       }
     },
     "packages/modules/IPsec": {
@@ -21632,7 +21632,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_modules_Nfc",
-          "revision": "bfe3bf15b300f65a5aa08e95fe5078103dac354c",
+          "revision": "32228dca0ebea4cacdee25ba49e2c3e2f6920ad4",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -21643,10 +21643,10 @@
         "active": true
       },
       "lock": {
-        "commit": "bfe3bf15b300f65a5aa08e95fe5078103dac354c",
-        "nix_hash": "sha256-RdL898tjGBJ0h6lEPDHasCWz7YEffBFzwjyOLgjLQnU=",
-        "path": "/nix/store/vv9943kh49hfmwnbnxg8s0y6h6q0zcrv-platform_packages_modules_Nfc-bfe3bf1",
-        "date": 1796309497
+        "commit": "32228dca0ebea4cacdee25ba49e2c3e2f6920ad4",
+        "nix_hash": "sha256-/KwwBj9LSBKT4hZmZ+N/46xl6FguDKslIdCtA4INSJY=",
+        "path": "/nix/store/4p0gy74aazwcj27xdfng60ybqyqr9z0r-platform_packages_modules_Nfc-32228dc",
+        "date": 1798306704
       }
     },
     "packages/modules/NpuManager": {
@@ -21716,7 +21716,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_modules_Permission",
-          "revision": "6b91ec8bcdad342da6d3501a99e5f53cf6d2a11b",
+          "revision": "1f4324fcb842b9b93d071e9116c133b0474f7a21",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -21727,10 +21727,10 @@
         "active": true
       },
       "lock": {
-        "commit": "6b91ec8bcdad342da6d3501a99e5f53cf6d2a11b",
-        "nix_hash": "sha256-uPPiesYOWp6NdILcGVOLlOyTzf2CP+0ve9ZrfCb3do0=",
-        "path": "/nix/store/8kig0n2j0ljiwsblmrq95fs4g6pip6x4-platform_packages_modules_Permission-6b91ec8",
-        "date": 1796838829
+        "commit": "1f4324fcb842b9b93d071e9116c133b0474f7a21",
+        "nix_hash": "sha256-zI4dyNQuZfJAzaiefCXAz2bdLejGSEgw0A2UtRg5Lvk=",
+        "path": "/nix/store/cxxa0x553ci6nbyc1wfwn6grdbf8iazw-platform_packages_modules_Permission-1f4324f",
+        "date": 1797492988
       }
     },
     "packages/modules/Profiling": {
@@ -22050,7 +22050,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_modules_Virtualization",
-          "revision": "bada0795ba1b5a48e4fca423851e3a462ce34514",
+          "revision": "d6f6c3943773ef494d93af445a33958e32afe8a5",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -22061,10 +22061,10 @@
         "active": true
       },
       "lock": {
-        "commit": "bada0795ba1b5a48e4fca423851e3a462ce34514",
-        "nix_hash": "sha256-aTdLbSG9edYAO0lh0YT68M3nRMVibIEUkKRnrbyTbuo=",
-        "path": "/nix/store/85s00k0ggfcn9yl4bjl8l41jdg2sjwvk-platform_packages_modules_Virtualization-bada079",
-        "date": 1796872472
+        "commit": "d6f6c3943773ef494d93af445a33958e32afe8a5",
+        "nix_hash": "sha256-Aw7uar0p5nBqxJ/AXNhefVGKeVhVNElzFU/aexw7hR0=",
+        "path": "/nix/store/nnqqcnyzj4l4haplb45h2l9vqb9jcfhq-platform_packages_modules_Virtualization-d6f6c39",
+        "date": 1798222077
       }
     },
     "packages/modules/WebApp": {
@@ -22134,7 +22134,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_modules_Wifi",
-          "revision": "1ba286ca9c4dcdb4a41fd6d34d1ea5becef18212",
+          "revision": "6e88f2a2b5bd7e820fd775bc68bda29b042a7a52",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -22145,10 +22145,10 @@
         "active": true
       },
       "lock": {
-        "commit": "1ba286ca9c4dcdb4a41fd6d34d1ea5becef18212",
-        "nix_hash": "sha256-jmwfihFobp7l+cRWHo1UQ3SOfECnacTcX6w1FXQt1ek=",
-        "path": "/nix/store/8jfclhmkpf6xc7gmb6s0xk3m8nv3m9kw-platform_packages_modules_Wifi-1ba286c",
-        "date": 1796149064
+        "commit": "6e88f2a2b5bd7e820fd775bc68bda29b042a7a52",
+        "nix_hash": "sha256-5a8ZNR3PttwsZXlHpeKLw7eZHEZOEIQn8NlnkibXFD0=",
+        "path": "/nix/store/rp95hvkaqpzjqzf7xn175fvph1pivq3r-platform_packages_modules_Wifi-6e88f2a",
+        "date": 1798160187
       }
     },
     "packages/modules/adb": {
@@ -22410,7 +22410,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_providers_ContactsProvider",
-          "revision": "185cc6b1228cec892ac2f89f3b2bb08fa052f048",
+          "revision": "dc59613fbcb24e55c2d1d8b9190febdc6c12a30e",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -22421,10 +22421,10 @@
         "active": true
       },
       "lock": {
-        "commit": "185cc6b1228cec892ac2f89f3b2bb08fa052f048",
-        "nix_hash": "sha256-eTvDAB5d8bsMeQUQLxoSmiAy69zwirzXDqxfVmEmBaY=",
-        "path": "/nix/store/a5nz5r1hmhbcar96plf0j7ljdx3c750p-platform_packages_providers_ContactsProvider-185cc6b",
-        "date": 1796233259
+        "commit": "dc59613fbcb24e55c2d1d8b9190febdc6c12a30e",
+        "nix_hash": "sha256-FREEVu5OIaUUvlDKgb8qpgkstWvx6Fr8E9r+sDU57cA=",
+        "path": "/nix/store/h1xlig9nkyngwjz647siki433mkpz5a4-platform_packages_providers_ContactsProvider-dc59613",
+        "date": 1797297189
       }
     },
     "packages/providers/DownloadProvider": {
@@ -22467,7 +22467,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_providers_MediaProvider",
-          "revision": "4779cd0deabd45f3fd66569b727c02b084e49cbd",
+          "revision": "61eb10af778e851ff6ca7ffb0b26a54ef6c19dc3",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -22478,10 +22478,10 @@
         "active": true
       },
       "lock": {
-        "commit": "4779cd0deabd45f3fd66569b727c02b084e49cbd",
-        "nix_hash": "sha256-uOEl5SnOCqjwPX6+v1NAFXUA2D8alvPpu1KBvdCyxJY=",
-        "path": "/nix/store/zqf95bib3njx4znl4gg9r841xsn2z5h6-platform_packages_providers_MediaProvider-4779cd0",
-        "date": 1796148972
+        "commit": "61eb10af778e851ff6ca7ffb0b26a54ef6c19dc3",
+        "nix_hash": "sha256-uWhWV8Zy129vSsG2VrwsP0i89gE++OSQFdPz2yMFnX8=",
+        "path": "/nix/store/cbhxgmmpagrynsj1ib4wk9szpi653lh6-platform_packages_providers_MediaProvider-61eb10a",
+        "date": 1798317326
       }
     },
     "packages/providers/PartnerBookmarksProvider": {
@@ -22940,7 +22940,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_packages_services_Telephony",
-          "revision": "039db87cd169164c447c20c6b5221648f5dce732",
+          "revision": "56965d8b0a2248623884111f7991dffd88d2c9f6",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -22951,10 +22951,10 @@
         "active": true
       },
       "lock": {
-        "commit": "039db87cd169164c447c20c6b5221648f5dce732",
-        "nix_hash": "sha256-/IOPQgo3u1FuZ1YnFWVTT/pisGo0424hhWDFogA8DRo=",
-        "path": "/nix/store/x5hyf977rlakg6lsllcc64bx0z9f255r-platform_packages_services_Telephony-039db87",
-        "date": 1796151846
+        "commit": "56965d8b0a2248623884111f7991dffd88d2c9f6",
+        "nix_hash": "sha256-Yooxge/nXLo8VgAru/GXro/dF+7uxHOt40LHkwA1jVA=",
+        "path": "/nix/store/22qsq3arwwn80qg7ryvpllzvba5n1zrh-platform_packages_services_Telephony-56965d8",
+        "date": 1798064524
       }
     },
     "packages/services/display_safety": {
@@ -24370,7 +24370,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/script",
-          "revision": "b276dc2540b35d90394d497889c57b59e5718e06",
+          "revision": "63f1e96707b4c07abcdbd49fbac1d875d42e1729",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -24381,10 +24381,10 @@
         "active": true
       },
       "lock": {
-        "commit": "b276dc2540b35d90394d497889c57b59e5718e06",
-        "nix_hash": "sha256-vWnCthbdhIKQqE+XIrWgDRtXby/8z63ndvprQ0A4+Kk=",
-        "path": "/nix/store/ybx2ngfjm4g6b2dp0qf361pj571ndpid-script-b276dc2",
-        "date": 1796715357
+        "commit": "63f1e96707b4c07abcdbd49fbac1d875d42e1729",
+        "nix_hash": "sha256-u4pabLPUN6I/2zyRugKsvDUY/T2917s1jki0v0B9OGY=",
+        "path": "/nix/store/rdfxziz34m3m1j6yixxg60c8mmwp2pp9-script-63f1e96",
+        "date": 1798400998
       }
     },
     "sdk": {
@@ -24641,7 +24641,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_system_core",
-          "revision": "d60ff1510b60750246f34d384f7bf184a3fcb34f",
+          "revision": "7fafe794694d93bc77c3fb82eea52e3ecbb98ddc",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -24652,10 +24652,10 @@
         "active": true
       },
       "lock": {
-        "commit": "d60ff1510b60750246f34d384f7bf184a3fcb34f",
-        "nix_hash": "sha256-/QZFNecxCwhk3+mavMh3hqmp9npabFAVUN5MTxVHLRU=",
-        "path": "/nix/store/dx0g9dz3fp1i4zp4jqyyfj8943ks3ld3-platform_system_core-d60ff15",
-        "date": 1796150698
+        "commit": "7fafe794694d93bc77c3fb82eea52e3ecbb98ddc",
+        "nix_hash": "sha256-wfP9mQm1d1WTz4AmF80uzsfsdgskK/n+3iL8tlxkSmw=",
+        "path": "/nix/store/wcf81ma2q6dkaf0is6j1dmvkyz78jhcv-platform_system_core-7fafe79",
+        "date": 1798064586
       }
     },
     "system/dmesgd": {
@@ -24695,7 +24695,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_system_extras",
-          "revision": "0c176421fbe712ee465e8f674525eb9cf052b462",
+          "revision": "f848058bc91a4da43bed045ffeb3ab526f3d5f15",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -24706,10 +24706,10 @@
         "active": true
       },
       "lock": {
-        "commit": "0c176421fbe712ee465e8f674525eb9cf052b462",
-        "nix_hash": "sha256-8OW5V5L8Lck/EBtnC7q7tzX03dDx8ObXpyzAz96IDtY=",
-        "path": "/nix/store/qabf4kb0mcfxgwvbjzi7zsx725mfvnw5-platform_system_extras-0c17642",
-        "date": 1793356214
+        "commit": "f848058bc91a4da43bed045ffeb3ab526f3d5f15",
+        "nix_hash": "sha256-7Jyg6V3TNv9JlHICQMmS8wQx1H90H8+4NL2t6lE8I+8=",
+        "path": "/nix/store/kwr09r2vih7qqr8g8p2snnclnyhgy0d1-platform_system_extras-f848058",
+        "date": 1798064595
       }
     },
     "system/fs/casefolding_remover": {
@@ -25912,7 +25912,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_system_sepolicy",
-          "revision": "cbd0df5c9304f88e470d264a57fd6383edb13fea",
+          "revision": "50f8fa1f9bb67ad35a94b5310ed7f89f5369ffd1",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -25923,10 +25923,10 @@
         "active": true
       },
       "lock": {
-        "commit": "cbd0df5c9304f88e470d264a57fd6383edb13fea",
-        "nix_hash": "sha256-Bx96obBEKP3UBOMxKh8agpI9FAN3HgNSkDwmJv+ccoA=",
-        "path": "/nix/store/l8h2ryplbw6m2yj827x3qxz6i2gd1l9x-platform_system_sepolicy-cbd0df5",
-        "date": 1795943927
+        "commit": "50f8fa1f9bb67ad35a94b5310ed7f89f5369ffd1",
+        "nix_hash": "sha256-A8cOhZ8LeoXZy3JmIC2j3xnWHe5tNeCnJj5q0GbiOiY=",
+        "path": "/nix/store/mrcf2ppk2ccz7v7akr74smj64c6ds3mm-platform_system_sepolicy-50f8fa1",
+        "date": 1798084845
       }
     },
     "system/server_configurable_flags": {
@@ -27408,7 +27408,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/platform_tools_arsclib",
-          "revision": "6a184b937649590313c252f6d8c63f218c3f989c",
+          "revision": "db5c353f59b5519a203770064786c9df4727d51c",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -27419,10 +27419,10 @@
         "active": true
       },
       "lock": {
-        "commit": "6a184b937649590313c252f6d8c63f218c3f989c",
-        "nix_hash": "sha256-mKwB5Kyur6zY3o6asb+oDUxzB895cy8k/qdKWBGsAL0=",
-        "path": "/nix/store/5q8638ybwgpiphadkxrxbssqr0xacfdb-platform_tools_arsclib-6a184b9",
-        "date": 1793988025
+        "commit": "db5c353f59b5519a203770064786c9df4727d51c",
+        "nix_hash": "sha256-MTZzyZus/EyOfHM2e5TxMVvuODYqUt9tszzBb7FDJ/g=",
+        "path": "/nix/store/4v5wg13ahyqim8a4avrypqcnhxvlic97-platform_tools_arsclib-db5c353",
+        "date": 1798064606
       }
     },
     "tools/asuite": {
@@ -28957,7 +28957,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/adevtool",
-          "revision": "cfb05e2878983340846fae460c11208f36f6daca",
+          "revision": "cc158375c02c3744c96c0828cd8252051bbf90c4",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -28968,10 +28968,10 @@
         "active": true
       },
       "lock": {
-        "commit": "cfb05e2878983340846fae460c11208f36f6daca",
-        "nix_hash": "sha256-79VoDVtSLv+I+w77mbptrMaJlTtpuRPmUSy8EWt3+5Y=",
-        "path": "/nix/store/vrqva4jn9kvrcs5x6fqsw29migjrl6rw-adevtool-cfb05e2",
-        "date": 1796882279
+        "commit": "cc158375c02c3744c96c0828cd8252051bbf90c4",
+        "nix_hash": "sha256-5+M19MkI0ysawkZ8Lz5r4sHka5ArXs0PBl2J3qZPMFI=",
+        "path": "/nix/store/0nz32ab63xmmzbbqls9cd5qqrzlqraqp-adevtool-cc15837",
+        "date": 1798233825
       }
     },
     "vendor/state": {
@@ -28982,7 +28982,7 @@
         "copyfiles": [],
         "repo_ref": {
           "repo_url": "https://github.com/GrapheneOS/vendor_state",
-          "revision": "79d8e7c5a548aaa6589332462a1b8722da2f85ea",
+          "revision": "22d0d6780e9ff189f503ecb148819bfa307d38e7",
           "fetch_lfs": true,
           "fetch_submodules": false
         },
@@ -28993,10 +28993,10 @@
         "active": true
       },
       "lock": {
-        "commit": "79d8e7c5a548aaa6589332462a1b8722da2f85ea",
-        "nix_hash": "sha256-zBordMfDx21SCI01oOWFYz5SLm0uIMGgnuGF6YVWTYg=",
-        "path": "/nix/store/9wdcsg5i8csl5n7x7wvyxx3ph0bjpzn3-vendor_state-79d8e7c",
-        "date": 1796389379
+        "commit": "22d0d6780e9ff189f503ecb148819bfa307d38e7",
+        "nix_hash": "sha256-YXfePNjlDeexz0ITL4szpi11yRf9u4Q/7SDJJaqJEPE=",
+        "path": "/nix/store/7cwsav6ffzfa7kwfdni11pngvs5xqw93-vendor_state-22d0d67",
+        "date": 1798064613
       }
     }
   }
